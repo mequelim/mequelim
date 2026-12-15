@@ -8,13 +8,6 @@
 </div>
 
 <div align="center">
-  <h1>💎 About Me</h1>
-</div>
-
-- Graduated in <b>Technology in Systems Analysis and Development</b>;</li>
-- I am <b>Software Engineer</b> with experience in TypeScript, Next.js, React Native, C#, .NET, Golang, Java, SQL/NoSQL databases and AWS.</li>
-
-<div align="center">
   <h2>⚡ My Main Stack</h2>
 </div>
 
