@@ -9,9 +9,10 @@
 
 <div align="center">
   <h1>💎 About Me</h1>
+  <img src="https://raw.githubusercontent.com/egonelbre/gophers/master/.thumb/animation/gopher-dance-long-3x.gif" width="42" alt="gopher" />
 </div>
 
-- Enthusiast of the best backend & mobile development technologies; <img src="https://raw.githubusercontent.com/egonelbre/gophers/master/.thumb/animation/gopher-dance-long-3x.gif" width="42" alt="gopher" />
+- Enthusiast of the best backend & mobile development technologies;
 - I am <b>Software Engineer</b> with experience in TypeScript, Next.js, React Native, C#, .NET, Golang, Java, SQL/NoSQL databases and AWS.</li>
 
 <div align="center">
