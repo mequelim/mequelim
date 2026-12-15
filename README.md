@@ -8,8 +8,7 @@
 </div>
 
 <div align="center">
-  <h1>💎 About Me</h1>
-  <img src="https://raw.githubusercontent.com/egonelbre/gophers/master/.thumb/animation/gopher-dance-long-3x.gif" width="42" alt="gopher" />
+  <h1>💎 About Me</h1> <img src="https://raw.githubusercontent.com/egonelbre/gophers/master/.thumb/animation/gopher-dance-long-3x.gif" width="42" alt="gopher" />
 </div>
 
 - Enthusiast of the best backend & mobile development technologies;
