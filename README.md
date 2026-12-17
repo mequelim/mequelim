@@ -19,13 +19,13 @@
 </div>
 
 - Enthusiast of the best backend & mobile development technologies;
-- I am <b>Software Engineer</b> with experience in TypeScript, Next.js, React Native, C#, .NET, Golang, Java, SQL/NoSQL databases and AWS.</li>
+- I am <b>Software Engineer</b> with experience in TypeScript, Angular, React Native, C#, .NET, Golang, Java, SQL/NoSQL databases and AWS.</li>
 
 <div align="center">
   <h2>💎 My Main Stack</h2>
 </div>
 
-- **Web**: Next.js (TypeScript);
+- **Web**: Angular (TypeScript);
 - **Mobile**: React Native (TypeScript);
 - **BackEnd**: C#, .NET (ASP.NET Core, EF Core), Golang, Java (Spring Boot, Hibernate), REST and GraphQL;
 - **Databases**: PostgreSQL, MongoDB, Redis and Amazon DynamoDB;
